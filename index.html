@@ -1,0 +1,216 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Tourism 2026 | Ultimate Guide</title>
+    <style>
+        :root {
+            --primary: #1e272e;
+            --accent: #ff9f43;
+            --bg: #f1f2f6;
+            --card-bg: #ffffff;
+            --text-main: #2f3542;
+            --text-muted: #747d8c;
+            --success: #2ed573;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', 'Segoe UI', sans-serif; }
+        body { background-color: var(--bg); color: var(--text-main); scroll-behavior: smooth; }
+
+        /* Navigation */
+        nav { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); height: 70px; display: flex; align-items: center; justify-content: space-between; padding: 0 5%; position: fixed; width: 100%; top: 0; z-index: 1000; box-shadow: 0 2px 15px rgba(0,0,0,0.05); }
+        .logo { font-weight: 800; font-size: 1.5rem; color: var(--primary); letter-spacing: -1px; }
+        .logo span { color: var(--accent); }
+
+        /* Hero */
+        .hero { height: 50vh; background: linear-gradient(45deg, rgba(0,0,0,0.7), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1548013146-72479768b921?auto=format&fit=crop&w=1600&q=80'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: white; margin-top: 70px; text-align: center; }
+        .hero h1 { font-size: 3.5rem; text-transform: uppercase; letter-spacing: 2px; }
+
+        /* Content Container */
+        .main-content { max-width: 1300px; margin: 50px auto; padding: 0 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 30px; }
+
+        /* Neat Destination Cards */
+        .card { background: var(--card-bg); border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.08); transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); display: flex; flex-direction: column; border: 1px solid rgba(0,0,0,0.03); }
+        .card:hover { transform: translateY(-12px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        
+        .img-container { position: relative; height: 220px; overflow: hidden; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .card:hover .card-img { transform: scale(1.1); }
+        
+        .badge { position: absolute; top: 15px; right: 15px; background: var(--accent); color: white; padding: 5px 15px; border-radius: 50px; font-size: 0.75rem; font-weight: 700; }
+
+        .card-body { padding: 25px; flex-grow: 1; }
+        .card-body h3 { font-size: 1.4rem; margin-bottom: 8px; color: var(--primary); }
+        .city { color: var(--text-muted); font-size: 0.9rem; margin-bottom: 15px; display: flex; align-items: center; }
+        
+        .feature-box { background: #f8f9fa; padding: 12px; border-radius: 12px; font-size: 0.88rem; margin-bottom: 15px; line-height: 1.4; border-left: 3px solid var(--accent); }
+        
+        .footer-info { border-top: 1px solid #eee; padding-top: 15px; display: flex; justify-content: space-between; align-items: center; }
+        .fee-pill { background: #e8faf0; color: var(--success); padding: 4px 12px; border-radius: 6px; font-weight: 700; font-size: 0.9rem; }
+
+        footer { background: var(--primary); color: white; padding: 60px 20px; text-align: center; margin-top: 80px; }
+
+        /* Responsive */
+        @media (max-width: 768px) { .hero h1 { font-size: 2.2rem; } .grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">INCREDIBLE<span>INDIA</span></div>
+    <div style="font-size: 0.8rem; font-weight: 600; color: var(--text-muted);">GUIDE 2026</div>
+</nav>
+
+<header class="hero">
+    <h1>Explore the Wonders</h1>
+</header>
+
+<div class="main-content">
+    <div class="grid">
+        
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=800" class="card-img" alt="Taj Mahal">
+                <span class="badge">UNESCO SITE</span>
+            </div>
+            <div class="card-body">
+                <h3>Taj Mahal</h3>
+                <div class="city">📍 Agra, Uttar Pradesh</div>
+                <div class="feature-box">The world's most famous monument of love. Built with pure white Makrana marble.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Dharmapuri, Tajganj, Agra</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">₹50 (Indians)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1514222134-b57cbb8ce073?auto=format&fit=crop&w=800" class="card-img" alt="Golden Temple">
+                <span class="badge">SPIRITUAL</span>
+            </div>
+            <div class="card-body">
+                <h3>Golden Temple</h3>
+                <div class="city">📍 Amritsar, Punjab</div>
+                <div class="feature-box">The holiest Sikh shrine. Famous for its 24-karat gold leaf covering and free community kitchen.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Golden Temple Rd, Amritsar</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">Free Entry</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?auto=format&fit=crop&w=800" class="card-img" alt="Hawa Mahal">
+                <span class="badge">HERITAGE</span>
+            </div>
+            <div class="card-body">
+                <h3>Hawa Mahal</h3>
+                <div class="city">📍 Jaipur, Rajasthan</div>
+                <div class="feature-box">"Palace of Winds" featuring 953 honeycombed windows allowing royal ladies to watch streets.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Badi Choupad, Jaipur</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">₹50 (Indians)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=800" class="card-img" alt="Meenakshi Temple">
+                <span class="badge">ARCHITECTURE</span>
+            </div>
+            <div class="card-body">
+                <h3>Meenakshi Temple</h3>
+                <div class="city">📍 Madurai, Tamil Nadu</div>
+                <div class="feature-box">Historic Hindu temple on the southern bank of Vaigai River with 14 colorful gateway towers.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Madurai, Tamil Nadu</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">Free Entry</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1523544545175-92e04b96d26b?auto=format&fit=crop&w=800" class="card-img" alt="Qutub Minar">
+                <span class="badge">HISTORY</span>
+            </div>
+            <div class="card-body">
+                <h3>Qutub Minar</h3>
+                <div class="city">📍 New Delhi</div>
+                <div class="feature-box">The world's tallest brick minaret at 72.5 meters, showcasing fine Indo-Islamic architecture.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Mehrauli, New Delhi</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">₹40 (Indians)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1558431382-27e303142255?auto=format&fit=crop&w=800" class="card-img" alt="Victoria Memorial">
+                <span class="badge">MUSEUM</span>
+            </div>
+            <div class="card-body">
+                <h3>Victoria Memorial</h3>
+                <div class="city">📍 Kolkata, West Bengal</div>
+                <div class="feature-box">Large marble building dedicated to Queen Victoria, now a museum with extensive gardens.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Victoria Memorial Hall, Kolkata</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">₹30 (Indians)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1600100397608-f0907404432c?auto=format&fit=crop&w=800" class="card-img" alt="Ajanta Caves">
+                <span class="badge">ANCIENT ART</span>
+            </div>
+            <div class="card-body">
+                <h3>Ajanta Caves</h3>
+                <div class="city">📍 Aurangabad, Maharashtra</div>
+                <div class="feature-box">30 rock-cut Buddhist cave monuments dating from the 2nd century BCE to about 480 CE.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Ajanta, Maharashtra</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Entry Fee:</span>
+                    <span class="fee-pill">₹40 (Indians)</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="img-container">
+                <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=800" class="card-img" alt="Kerala Backwaters">
+                <span class="badge">RELAXATION</span>
+            </div>
+            <div class="card-body">
+                <h3>Backwaters</h3>
+                <div class="city">📍 Alleppey, Kerala</div>
+                <div class="feature-box">Experience staying in traditional "Kettuvallam" houseboats while floating on tranquil lagoons.</div>
+                <p style="font-size: 0.8rem; color: #666; margin-bottom: 10px;"><b>Address:</b> Punnamada, Alleppey</p>
+                <div class="footer-info">
+                    <span style="font-size: 0.8rem;">Houseboat:</span>
+                    <span class="fee-pill">₹7,000+ (Day)</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Incredible India Tourism Portal | Built for Clarity</p>
+</footer>
+
+</body>
+</html>
